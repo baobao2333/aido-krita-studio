@@ -1,0 +1,5 @@
+*.md text eol=lf
+*.kra binary
+*.png binary
+*.jpg binary
+SHA256SUMS text eol=lf

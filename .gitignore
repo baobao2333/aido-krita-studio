@@ -1,0 +1,8 @@
+*.mkv
+*.mp4
+*.mov
+*.avi
+*.webm
+*.kra~
+*.kra-autosave.kra
+recordings/
