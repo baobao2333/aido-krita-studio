@@ -1,0 +1,4 @@
+interface:
+  display_name: "Krita 粗墨平涂"
+  short_description: "用压感笔在 Krita 分层绘制粗墨角色插画，核对人物神态与道具结构"
+  default_prompt: "用 $krita-ink-flats 按这次的角色设定和氛围画一张粗墨平涂插画，并录下 Krita 绘制过程。"
